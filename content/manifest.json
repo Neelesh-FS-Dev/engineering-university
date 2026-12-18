@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "status_values": [
+    "planned",
+    "drafted",
+    "reviewed",
+    "published"
+  ],
+  "modules": [
+    {
+      "id": "M01",
+      "slug": "networking-browser",
+      "title": "Internet, networking and browser internals",
+      "days": [
+        1
+      ],
+      "topics": [
+        "DNS resolution",
+        "TCP handshake and congestion control",
+        "TLS 1.3 handshake",
+        "HTTP/1.1, HTTP/2, HTTP/3 (QUIC)",
+        "HTTP caching headers",
+        "CORS",
+        "Browser rendering pipeline",
+        "Event loop in the browser"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M02",
+      "slug": "js-ts-internals",
+      "title": "Advanced JavaScript and TypeScript internals",
+      "days": [
+        2
+      ],
+      "topics": [
+        "Execution context and closures",
+        "Prototype chain",
+        "Event loop, microtasks and macrotasks",
+        "Promises and async/await internals",
+        "Memory model and garbage collection",
+        "TypeScript type system (generics, conditional and mapped types)",
+        "Structural typing and variance",
+        "Module systems (ESM vs CJS)"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M03",
+      "slug": "java-jvm",
+      "title": "Java, JVM, collections and multithreading",
+      "days": [
+        3
+      ],
+      "topics": [
+        "JVM memory model and happens-before",
+        "Garbage collectors (G1, ZGC)",
+        "HashMap and ConcurrentHashMap internals",
+        "synchronized vs ReentrantLock",
+        "ExecutorService and CompletableFuture",
+        "Virtual threads (Project Loom)",
+        "Deadlock diagnosis"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M04",
+      "slug": "advanced-react",
+      "title": "Advanced React and frontend architecture",
+      "days": [
+        4
+      ],
+      "topics": [
+        "Rendering and reconciliation",
+        "Concurrent features (transitions, Suspense)",
+        "State management boundaries",
+        "Server Components and streaming",
+        "Performance profiling",
+        "Micro-frontends and module federation"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M05",
+      "slug": "react-native",
+      "title": "React Native and mobile application architecture",
+      "days": [
+        5
+      ],
+      "topics": [
+        "New Architecture (JSI, Fabric, TurboModules, Codegen)",
+        "Hermes engine",
+        "Bridgeless mode",
+        "List virtualization (FlashList, FlatList tuning)",
+        "Reanimated and UI-thread animation",
+        "Offline-first sync",
+        "Release-build profiling"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M06",
+      "slug": "backend-frameworks",
+      "title": "Node.js, Express, NestJS and Spring Boot",
+      "days": [
+        6
+      ],
+      "topics": [
+        "Node.js event loop and libuv phases",
+        "Streams and backpressure",
+        "Express middleware model",
+        "NestJS modules, providers and DI",
+        "NestJS microservice transports (@MessagePattern vs @EventPattern)",
+        "Spring Boot auto-configuration",
+        "Spring transaction proxies and self-invocation"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M07",
+      "slug": "auth-security",
+      "title": "Authentication, authorization and application security",
+      "days": [
+        7
+      ],
+      "topics": [
+        "Sessions vs JWT",
+        "OAuth 2.0 and OIDC",
+        "Refresh token rotation",
+        "RBAC and ABAC",
+        "OWASP Top 10",
+        "Webhook signature verification (HMAC)",
+        "Secrets management"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M08",
+      "slug": "databases",
+      "title": "SQL, NoSQL and database internals",
+      "days": [
+        8
+      ],
+      "topics": [
+        "Relational model and normalization",
+        "PostgreSQL MVCC",
+        "Storage engines (B-tree, LSM tree)",
+        "Replication (leader-follower)",
+        "Document and key-value stores",
+        "Schema migrations"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M09",
+      "slug": "indexing-query",
+      "title": "Database indexing and query optimization",
+      "days": [
+        9
+      ],
+      "topics": [
+        "B-tree and composite indexes",
+        "Covering and partial indexes",
+        "EXPLAIN ANALYZE",
+        "Pagination (offset vs keyset)",
+        "N+1 queries",
+        "Index write amplification"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M10",
+      "slug": "transactions-locking",
+      "title": "Database transactions, concurrency and distributed locking",
+      "days": [
+        10
+      ],
+      "topics": [
+        "ACID and isolation levels",
+        "Anomalies (dirty, non-repeatable, phantom, write skew)",
+        "Pessimistic vs optimistic locking",
+        "SELECT ... FOR UPDATE",
+        "Idempotency keys",
+        "Distributed locks and fencing tokens"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M11",
+      "slug": "redis-caching",
+      "title": "Redis, caching strategies and Elasticsearch",
+      "days": [
+        11,
+        12
+      ],
+      "topics": [
+        "Redis data structures",
+        "Cache-aside, write-through, write-behind",
+        "Cache stampede and request coalescing",
+        "TTL and eviction policies",
+        "Redis persistence (RDB, AOF)",
+        "Elasticsearch inverted index and analyzers",
+        "Search relevance and reindexing"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M12",
+      "slug": "api-backend-architecture",
+      "title": "API design and backend architecture",
+      "days": [
+        13
+      ],
+      "topics": [
+        "REST resource design",
+        "GraphQL trade-offs",
+        "gRPC",
+        "Pagination, versioning and error contracts",
+        "Rate limiting algorithms",
+        "Layered and hexagonal architecture"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M13",
+      "slug": "microservices-events",
+      "title": "Microservices and event-driven architecture",
+      "days": [
+        15,
+        16,
+        17
+      ],
+      "topics": [
+        "Service boundaries and bounded contexts",
+        "Kafka partitions and consumer groups",
+        "RabbitMQ exchanges and queues",
+        "Outbox pattern",
+        "Saga orchestration and choreography",
+        "Retries, DLQ and circuit breakers",
+        "Exactly-once vs at-least-once delivery"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M14",
+      "slug": "realtime",
+      "title": "WebSockets and real-time distributed systems",
+      "days": [
+        18
+      ],
+      "topics": [
+        "WebSocket handshake and framing",
+        "Server-Sent Events",
+        "Fan-out with Redis pub/sub",
+        "Reconnection and message ordering",
+        "Presence systems"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M15",
+      "slug": "system-design",
+      "title": "High-level design, low-level design and scalability",
+      "days": [
+        19
+      ],
+      "topics": [
+        "Capacity estimation",
+        "Load balancing algorithms",
+        "Sharding and consistent hashing",
+        "CAP and PACELC",
+        "Replication and failover",
+        "Low-level design and class modelling"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M16",
+      "slug": "linux-git-nginx",
+      "title": "Linux, Git, shell scripting and Nginx",
+      "days": [
+        20
+      ],
+      "topics": [
+        "Processes, file descriptors and signals",
+        "Git internals (objects, refs)",
+        "Shell scripting safety",
+        "Nginx reverse proxy and load balancing"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M17",
+      "slug": "containers-kubernetes",
+      "title": "Docker, Kubernetes and Helm",
+      "days": [
+        20,
+        21
+      ],
+      "topics": [
+        "Linux namespaces and cgroups",
+        "Docker image layers",
+        "Kubernetes pods, deployments and services",
+        "Probes and rolling updates",
+        "Horizontal Pod Autoscaler",
+        "Helm charts"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M18",
+      "slug": "aws-cloud",
+      "title": "AWS, cloud architecture and Terraform",
+      "days": [
+        22,
+        23
+      ],
+      "topics": [
+        "Compute (EC2, ECS, Lambda)",
+        "Storage (S3, EBS)",
+        "RDS and DynamoDB",
+        "VPC, subnets and security groups",
+        "IAM",
+        "Terraform state and modules"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M19",
+      "slug": "cicd-observability",
+      "title": "CI/CD, testing, observability and reliability engineering",
+      "days": [
+        24,
+        25,
+        26
+      ],
+      "topics": [
+        "Deployment strategies (blue-green, canary)",
+        "Test pyramid",
+        "Load testing",
+        "Chaos engineering",
+        "Metrics, logs and traces",
+        "SLI, SLO and error budgets"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M20",
+      "slug": "genai-agents",
+      "title": "Generative AI, LLMs, RAG, MCP and AI agents",
+      "days": [
+        27,
+        28,
+        29
+      ],
+      "topics": [
+        "Tokens and context windows",
+        "Embeddings and vector search",
+        "RAG pipeline (chunking, hybrid search, reranking)",
+        "RAG evaluation",
+        "MCP vs function calling",
+        "Agent planning and tool use",
+        "Prompt injection and access control in RAG"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M21",
+      "slug": "agentic-engineering",
+      "title": "Agentic software engineering, Claude Code and forward deployed engineering",
+      "days": [
+        29,
+        30
+      ],
+      "topics": [
+        "Agentic coding workflows",
+        "Claude Code configuration (CLAUDE.md, hooks, MCP)",
+        "Evaluating non-deterministic systems",
+        "Forward deployed engineering practice",
+        "Production architecture review"
+      ],
+      "status": "drafted"
+    },
+    {
+      "id": "M22",
+      "slug": "ticket-booking-capstone",
+      "title": "Concurrent ticket booking system (capstone project)",
+      "days": [
+        14
+      ],
+      "topics": [
+        "Seat-hold model and expiry",
+        "Double-booking prevention with DB constraints and row locks",
+        "Idempotent booking requests",
+        "Load test with 100 and 1,000,000 concurrent buyers (hypothetical scale, stated explicitly)"
+      ],
+      "status": "drafted"
+    }
+  ],
+  "missing_concepts_added": [
+    "Idempotency",
+    "Backpressure",
+    "Rate limiting",
+    "Feature flags",
+    "Data consistency models",
+    "Tenancy and multi-tenant isolation",
+    "Cost engineering for cloud and LLM usage"
+  ]
+}

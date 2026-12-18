@@ -1,0 +1,41 @@
+# promtool unit tests for slo-burn.rules.yml. Run: promtool test rules labs/observability/slo-burn.test.yml
+rule_files:
+  - slo-burn.rules.yml
+evaluation_interval: 1m
+tests:
+  - name: healthy service never pages
+    interval: 1m
+    input_series:
+      - series: 'http_requests_total{code="200", instance="a"}'
+        values: '0+1000x90'
+      - series: 'http_requests_total{code="500", instance="a"}'
+        values: '0+1x90'
+    alert_rule_test:
+      - eval_time: 60m
+        alertname: ErrorBudgetBurnFast
+        exp_alerts: []
+  - name: "sustained 2% errors: pending at 1m, firing at 3m (for 2m)"
+    interval: 1m
+    input_series:
+      - series: 'http_requests_total{code="200", instance="a"}'
+        values: '0+980x90'
+      - series: 'http_requests_total{code="500", instance="a"}'
+        values: '0+20x90'
+    alert_rule_test:
+      - eval_time: 1m
+        alertname: ErrorBudgetBurnFast
+        exp_alerts: []
+      - eval_time: 3m
+        alertname: ErrorBudgetBurnFast
+        exp_alerts:
+          - exp_labels:
+              severity: page
+            exp_annotations:
+              summary: "Error budget burning 14.4 times too fast (1h and 5m windows)"
+      - eval_time: 30m
+        alertname: ErrorBudgetBurnFast
+        exp_alerts:
+          - exp_labels:
+              severity: page
+            exp_annotations:
+              summary: "Error budget burning 14.4 times too fast (1h and 5m windows)"

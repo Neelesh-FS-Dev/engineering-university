@@ -1,0 +1,16 @@
+# Multi-window burn-rate alert for a 99.9% availability SLO (error budget 0.1%).
+# Window pair from the Google SRE Workbook: 14.4x burn over 1h and 5m means 2% of a 30-day budget is gone in one hour.
+groups:
+  - name: slo-availability
+    rules:
+      - record: job:http_errors:ratio_rate5m
+        expr: sum(rate(http_requests_total{code=~"5.."}[5m])) / sum(rate(http_requests_total[5m]))
+      - record: job:http_errors:ratio_rate1h
+        expr: sum(rate(http_requests_total{code=~"5.."}[1h])) / sum(rate(http_requests_total[1h]))
+      - alert: ErrorBudgetBurnFast
+        expr: job:http_errors:ratio_rate1h > (14.4 * 0.001) and job:http_errors:ratio_rate5m > (14.4 * 0.001)
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "Error budget burning 14.4 times too fast (1h and 5m windows)"
